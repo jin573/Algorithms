@@ -144,4 +144,20 @@
 |  |
 | ------- |
 | [0933-number-of-recent-calls](https://github.com/jin573/Algorithms/tree/master/0933-number-of-recent-calls) |
+## Tree
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/jin573/Algorithms/tree/master/0100-same-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/jin573/Algorithms/tree/master/0100-same-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/jin573/Algorithms/tree/master/0100-same-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/jin573/Algorithms/tree/master/0100-same-tree) |
 <!---LeetCode Topics End-->
