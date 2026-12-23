@@ -19,6 +19,7 @@
 | [0706-design-hashmap](https://github.com/jin573/Algorithms/tree/master/0706-design-hashmap) |
 | [0739-daily-temperatures](https://github.com/jin573/Algorithms/tree/master/0739-daily-temperatures) |
 | [0875-koko-eating-bananas](https://github.com/jin573/Algorithms/tree/master/0875-koko-eating-bananas) |
+| [1046-last-stone-weight](https://github.com/jin573/Algorithms/tree/master/1046-last-stone-weight) |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/jin573/Algorithms/tree/master/2517-maximum-tastiness-of-candy-basket) |
 ## Binary Search
 |  |
@@ -183,4 +184,5 @@
 |  |
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/jin573/Algorithms/tree/master/0703-kth-largest-element-in-a-stream) |
+| [1046-last-stone-weight](https://github.com/jin573/Algorithms/tree/master/1046-last-stone-weight) |
 <!---LeetCode Topics End-->
