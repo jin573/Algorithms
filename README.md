@@ -165,12 +165,14 @@
 | [0098-validate-binary-search-tree](https://github.com/jin573/Algorithms/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/jin573/Algorithms/tree/master/0100-same-tree) |
 | [0226-invert-binary-tree](https://github.com/jin573/Algorithms/tree/master/0226-invert-binary-tree) |
+| [1971-find-if-path-exists-in-graph](https://github.com/jin573/Algorithms/tree/master/1971-find-if-path-exists-in-graph) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/jin573/Algorithms/tree/master/0100-same-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/jin573/Algorithms/tree/master/0102-binary-tree-level-order-traversal) |
 | [0226-invert-binary-tree](https://github.com/jin573/Algorithms/tree/master/0226-invert-binary-tree) |
+| [1971-find-if-path-exists-in-graph](https://github.com/jin573/Algorithms/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
 |  |
 | ------- |
@@ -213,4 +215,12 @@
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/jin573/Algorithms/tree/master/0973-k-closest-points-to-origin) |
+## Union-Find
+|  |
+| ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/jin573/Algorithms/tree/master/1971-find-if-path-exists-in-graph) |
+## Graph Theory
+|  |
+| ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/jin573/Algorithms/tree/master/1971-find-if-path-exists-in-graph) |
 <!---LeetCode Topics End-->
