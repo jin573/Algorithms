@@ -20,6 +20,7 @@
 | [0706-design-hashmap](https://github.com/jin573/Algorithms/tree/master/0706-design-hashmap) |
 | [0739-daily-temperatures](https://github.com/jin573/Algorithms/tree/master/0739-daily-temperatures) |
 | [0875-koko-eating-bananas](https://github.com/jin573/Algorithms/tree/master/0875-koko-eating-bananas) |
+| [0973-k-closest-points-to-origin](https://github.com/jin573/Algorithms/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/jin573/Algorithms/tree/master/1046-last-stone-weight) |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/jin573/Algorithms/tree/master/2517-maximum-tastiness-of-candy-basket) |
 ## Binary Search
@@ -49,6 +50,7 @@
 | [0435-non-overlapping-intervals](https://github.com/jin573/Algorithms/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/jin573/Algorithms/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0646-maximum-length-of-pair-chain](https://github.com/jin573/Algorithms/tree/master/0646-maximum-length-of-pair-chain) |
+| [0973-k-closest-points-to-origin](https://github.com/jin573/Algorithms/tree/master/0973-k-closest-points-to-origin) |
 | [2517-maximum-tastiness-of-candy-basket](https://github.com/jin573/Algorithms/tree/master/2517-maximum-tastiness-of-candy-basket) |
 ## Dynamic Programming
 |  |
@@ -187,13 +189,28 @@
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/jin573/Algorithms/tree/master/0215-kth-largest-element-in-an-array) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/jin573/Algorithms/tree/master/0703-kth-largest-element-in-a-stream) |
+| [0973-k-closest-points-to-origin](https://github.com/jin573/Algorithms/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/jin573/Algorithms/tree/master/1046-last-stone-weight) |
 ## Divide and Conquer
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/jin573/Algorithms/tree/master/0215-kth-largest-element-in-an-array) |
+| [0973-k-closest-points-to-origin](https://github.com/jin573/Algorithms/tree/master/0973-k-closest-points-to-origin) |
 ## Quickselect
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/jin573/Algorithms/tree/master/0215-kth-largest-element-in-an-array) |
+| [0973-k-closest-points-to-origin](https://github.com/jin573/Algorithms/tree/master/0973-k-closest-points-to-origin) |
+## Math
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/jin573/Algorithms/tree/master/0973-k-closest-points-to-origin) |
+## Geometry
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/jin573/Algorithms/tree/master/0973-k-closest-points-to-origin) |
+## K-D Tree
+|  |
+| ------- |
+| [0973-k-closest-points-to-origin](https://github.com/jin573/Algorithms/tree/master/0973-k-closest-points-to-origin) |
 <!---LeetCode Topics End-->
